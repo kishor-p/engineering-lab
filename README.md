@@ -12,48 +12,6 @@ Each project is designed to be:
 
 ---
 
-## Projects
-
-### 1. Smart Task Orchestrator
-Manage long-running tasks with lifecycle management, retries, and real-time status updates.
-
-### 2. Inventory Reservation System
-Simulate stock reservation, concurrency handling, and business rule enforcement.
-
-### 3. Document Processing Pipeline
-Stage-based document workflow with restartable processing.
-
-### 4. Notification Delivery Platform
-Multi-channel notifications with retry policies and pluggable architecture.
-
-### 5. Observability Dashboard
-Metrics, logging, health checks, and error categorization for any of the previous projects.
-
----
-
-## Structure
-
-Each project follows the same architecture principles:
-
-- **Backend**
-  - Domain / core logic
-  - Application / use cases
-  - Infrastructure / DB and external services
-  - Interface / API endpoints
-
-- **Frontend**
-  - Feature modules
-  - Components
-  - Services (API + state management)
-  - Layout and reusable components
-
-- **Production considerations**
-  - Logging, metrics, error handling
-  - Retry & failure management
-  - Maintainable folder structure
-
----
-
 ## Notes
 
 - Projects are independent but follow consistent architecture patterns.  
